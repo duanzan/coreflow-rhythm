@@ -1,0 +1,10 @@
+{
+  "name": "CoreFlow · 静息律动",
+  "short_name": "CoreFlow",
+  "description": "坐姿隐蔽盆底律动节奏跟练 Web 应用",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#081014",
+  "theme_color": "#081014"
+}

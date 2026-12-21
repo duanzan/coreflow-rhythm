@@ -1,0 +1,15 @@
+{
+  "name": "coreflow-rhythm",
+  "version": "2.0.0",
+  "description": "Zero-dependency, discreet desk-break seated rhythm trainer with luminous Canvas beat track, ready for Cloudflare Workers.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

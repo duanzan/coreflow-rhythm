@@ -1,0 +1,18 @@
+# Dependencies & build artifacts
+node_modules/
+.wrangler/
+dist/
+
+# Local secrets & environment
+.dev.vars
+.env
+.env.*
+
+# Archives
+*.zip
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
